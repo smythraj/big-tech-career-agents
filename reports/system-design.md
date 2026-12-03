@@ -1,12 +1,12 @@
 # System Design Coach
 
-Generated: 2026-11-25T23:29:35+00:00 UTC
+Generated: 2026-12-03T17:05:30+00:00 UTC
 
 > Free deterministic coaching mode. No OpenAI API key is needed. Tasks and examples are prepared from a built-in curriculum; progress is only personalized when private Gist sync is configured.
 
-## Interview exercise: Design a news feed
+## Interview exercise: Design a file storage service
 
-**Requirements:** Serve personalized feeds with fresh posts and predictable latency.
+**Requirements:** Upload, download and share large files safely.
 
 ## 45-minute interview structure
 
@@ -19,11 +19,11 @@ Generated: 2026-11-25T23:29:35+00:00 UTC
 
 ## Starting design
 
-Create post, follow, read feed; post store, graph, fan-out, cache, ranking.
+Multipart upload, metadata, download URL; object storage, metadata DB, CDN, permissions.
 
 ## Risks you must discuss
 
-Compare fan-out-on-write/read, celebrity accounts, freshness, pagination and cache invalidation.
+Discuss resumable uploads, integrity, versioning, access control, replication and lifecycle.
 
 ## Self-score (0–4 each)
 
