@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-04T03:40:19+00:00 UTC
+Updated: 2026-12-05T11:16:32+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -14,16 +14,16 @@ Official search page responded. This does not confirm that any specific role is 
 
 Source: https://news.google.com/rss/search?q=Google%20software%20engineer%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en
 
+- [Google breaks silence on India layoff rumours, reveals how many jobs were actually cut - The Times of India](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1poaU04ZDExQUNHYXg0ZmhYcXNBTzlOeTNKN0tDWndNczg5N2dWOGZmenJXTnIxVkF0Z05xd215MnRoYnZXMjdzaExjUjBLY1hvZ01xWUVFUWNQaXk3Q1huVGtSWU5YeUhDT09tbUlsQlZ4QjZSQ2J6VUdkUEM0YzlMcWEwT3l0dGZYNTU4c0EyR090TTd5WWE5dkl0Vmp6R3pGSG5KSm5Cd0VHWjdhaWtjZmJDbEtXS29SLWwwWktMMWsxbldOcXRLcUJlaXpSOEhud1I0ZU4wWlM4Szd1Y1lGSEZseGdHZ2JlcXpzWHhEb1NlekHSAfsBQVVfeXFMTTJaSG10T3NCTmNldFZGVk1NOWZFTWFVaDBReTZLTnRWTXFfdEdKTElIUTZQc2J0Szc1V1Vlb2ctNXhtR0podjBRUlNBY1lMUUNfWVJvYzZtZjhBTlpGbU1oZld4R0QyT2prVkxYSlU4b1I3cnFsUWtZX21SV25nSGpmWndXempfMERxSlU2b211aUh3WkduczRRWjZsWW9BQlJGWF9KOHdoRjFiY0NDcjVnM3hsNFNRb2lKOWJyTTV5MTRGdmxSRkpzVGJfc3NiYzZsS29RZjJJNWtEMXoyVVM3V1JJQnRhaE56WHpUZ3BjQ3JMdWRiZjl5RE0?oc=5) — Tue, 24 Nov 2026 08:00:00 GMT
+  Google breaks silence on India layoff rumours, reveals how many jobs were actually cut The Times of India
 - [What Does a DevOps Engineer Do? A 2027 Career Guide - Coursera](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbXBER2ZzOEMtNFd3aFMtT1ZBbUJieHo5b2ZxZmJnSWYxd2FtRVA2X1QycXRYc3k4VWZ1QnpYc3Zlc0RWeEphcUczSzl4YkdYeVdodk5uVk9RRzVxOFlhcE9B?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   What Does a DevOps Engineer Do? A 2027 Career Guide Coursera
-- [7 High-Income Skills Worth Learning in 2027 - Coursera](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTHdtWWlTdl80Z0szUGZDenBZcDN4U2VUWmJzbDFqSEQ5b2lmYVMyWVphQzMxQnJZTEJwM1lPUExEQm41TnFUaTJvTmhOR1ptX2RRdnNkSXpybEJCSWQwcV9VdGVmZw?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  7 High-Income Skills Worth Learning in 2027 Coursera
-- [14 High-Demand Jobs in 2027 - Coursera](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CY3N3aWU2VDY4c1dxSGNXT21qUTYtQlR6eG9ZZjAzN1hhX1MtMUVjYkxpVVBCQXhFNC1YWl8wRnd0QlVJOWxJOGdzV3ZCQWpodjhTZDFIZzR5R25FZkpR?oc=5) — Fri, 20 Nov 2026 08:00:00 GMT
-  14 High-Demand Jobs in 2027 Coursera
-- [10 Essential IT Certifications for 2027 - Coursera](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT05HaFpvbjIzaDdKdFF0ajdaME5NN3V1a21sNWllZ295YXFQdHM3THc3cEZpd0R3c3hGbWNUSVd6amZycVJEQzkyZ3dQMUJKQjZFRFhvdTJDRFE1UVBvWWJmaGZ3a05vOHVFM05adUwyUHpaTG9sR2pJdFB6d1J6Qmppa2dzY3VmczU0dUYwdTlMUzg?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  10 Essential IT Certifications for 2027 Coursera
-- [7 In-Demand Data Analyst Skills to Get You Hired in 2027 - Coursera](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktleDRXNm1LSUFSX1kyQXc3U0ZVMFIzdlNjSFVFOGN3dDVldy1weENIUGJ4TThnVi03dFNBOW1IX1g2YTBxZk0wSmZzcUJyVlRpOUZ0S3lSM2xLUktJNk0yYTdMQUsxYlpuSDdRcU5oN3pnOF9QUU5oNmJmSmUtTDdDTDFfZw?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  7 In-Demand Data Analyst Skills to Get You Hired in 2027 Coursera
+- [US visa holders are fed up and leaving tech jobs - Taipei Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE5maHVmNnI0Qlo3dmtuT3ZqQnE1Ri0xSHcybUFtWUZ3VHJXbmdxdTNoZXRIdHVtTmxibUI5c09QeG5JbGdPRnktZEVfemZVTEtUamhPYi1PZE5FaW4wVnZNazFnd1d4ZWdfXzNFaEU2UDJMTlhKZVE?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
+  US visa holders are fed up and leaving tech jobs Taipei Times
+- [‘Golden Prison’: Indian Google engineer leaves US after six years on H-1B visa - The Indian Express](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVl6dDhjazhnSEtpNDUxeDNjYV9BbHJoeDZUUUxFSGlOUHY3cmplX2YtSldyclNLR3ZDNTF1TVFaNUU3c2hZaUgzemwyTVFTR0daLWxrRkJ5TWpVZDRJRk1uNEYyaE1heExVMkx4dUVmNzV6WFVseDBoWS15UUEzUV9hS0hfakRtazloRVhwOTBBZ24tT0ZNT2ZTcndjNU1JLXg5aS04YWV0WmdXLUdraS1IUVoyOWltNmxWXzZsTmvSAccBQVVfeXFMUEN5Njc0Z2RYUXpuckstcFNhNldoWjFzcmpqUGlBVWdWVkY2bVhvZG03NkZHdlJ4c0QwSjFEUzFRRlVSdnVKelNES2ZyMnFhNzVlN1FUMk9MbnpVR01ZSm1qZ0lCVVNrcGFGQWY2RURyZmdTNU1tOVg2dnE4NGlESXUzVlBRel9LZ3lLeWl5NGktMVNXM0VnMWppMDR6eFpEdjllQlVSMFZRUUo0M0MtUW8zQ2d5RTFsaFBFMXUyLUxKaFJERF8zMA?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
+  ‘Golden Prison’: Indian Google engineer leaves US after six years on H-1B visa The Indian Express
+- [H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9XeVRwWXJ0ZzVzNmw3eklTY05RMWVLdFJ0U0RJb3lCSk14VDhVaFRKbGJlNDFuemRqRFJ4YnZ1WHl3MHM5YVNtaUJHYWxWTnVGOE85cUxKX1MtRnBIWWNuMjVFQkd1MXRZNjViclQ3VHN1bmF2Wl9Sd3ZLZVhjc1E5RzQ4M3ZmcHk3MTMyY3lGU05IMFp5Ny1hbWFvZjhNM3hzQVZqUV9jeVN3MVFaNG40SkU?oc=5) — Fri, 20 Nov 2026 08:00:00 GMT
+  H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs Bloomberg.com
 
 ## Google engineering and hiring updates
 
@@ -40,8 +40,6 @@ Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20sof
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
-- [7 In-Demand IT Skills to Boost Your Resume in 2027 - Coursera](https://news.google.com/rss/articles/CBMidEFVX3lxTE1neXNWQ05zeXFqYmltX2Z2dExoY1cxRFotZ2xNSl8zWWFWcWgwY29xcFJpX2JqdGRMNzBHQkFwZkx6eFdDS2Y3SS1za0JlQkU3UWlFN1g2RFdiTGdaWnBjdGl6M0Y3bHdmM1diMXRCaVp5UFJC?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  7 In-Demand IT Skills to Boost Your Resume in 2027 Coursera
 - [Top 10 Best Coding Bootcamps In India In 2027 - inventiva.co.in](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0Y0Y0UyeXRQbkZ0Yi1ITFlMNWJqSEh1R0t0Qk1ERTlFN25KcEp3SkN5R3F5UmJXTjFhWDh5MEV3TUY5QUIzcER5Y2dJOG9HOWVGSHRrUmFZUFhPOS05TnF5bFpjajBZbkhYZGNjQ1dLZk9GZmlDT2xLWjllSF9TWlJ3OHFsODN6?oc=5) — Wed, 25 Nov 2026 17:58:18 GMT
   Top 10 Best Coding Bootcamps In India In 2027 inventiva.co.in
 
