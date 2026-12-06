@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T11:16:32+00:00",
+  "checked_at": "2026-12-06T11:03:06+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -13,12 +13,6 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1poaU04ZDExQUNHYXg0ZmhYcXNBTzlOeTNKN0tDWndNczg5N2dWOGZmenJXTnIxVkF0Z05xd215MnRoYnZXMjdzaExjUjBLY1hvZ01xWUVFUWNQaXk3Q1huVGtSWU5YeUhDT09tbUlsQlZ4QjZSQ2J6VUdkUEM0YzlMcWEwT3l0dGZYNTU4c0EyR090TTd5WWE5dkl0Vmp6R3pGSG5KSm5Cd0VHWjdhaWtjZmJDbEtXS29SLWwwWktMMWsxbldOcXRLcUJlaXpSOEhud1I0ZU4wWlM4Szd1Y1lGSEZseGdHZ2JlcXpzWHhEb1NlekHSAfsBQVVfeXFMTTJaSG10T3NCTmNldFZGVk1NOWZFTWFVaDBReTZLTnRWTXFfdEdKTElIUTZQc2J0Szc1V1Vlb2ctNXhtR0podjBRUlNBY1lMUUNfWVJvYzZtZjhBTlpGbU1oZld4R0QyT2prVkxYSlU4b1I3cnFsUWtZX21SV25nSGpmWndXempfMERxSlU2b211aUh3WkduczRRWjZsWW9BQlJGWF9KOHdoRjFiY0NDcjVnM3hsNFNRb2lKOWJyTTV5MTRGdmxSRkpzVGJfc3NiYzZsS29RZjJJNWtEMXoyVVM3V1JJQnRhaE56WHpUZ3BjQ3JMdWRiZjl5RE0?oc=5",
           "published": "Tue, 24 Nov 2026 08:00:00 GMT",
           "summary": "Google breaks silence on India layoff rumours, reveals how many jobs were actually cut The Times of India"
-        },
-        {
-          "title": "What Does a DevOps Engineer Do? A 2027 Career Guide - Coursera",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbXBER2ZzOEMtNFd3aFMtT1ZBbUJieHo5b2ZxZmJnSWYxd2FtRVA2X1QycXRYc3k4VWZ1QnpYc3Zlc0RWeEphcUczSzl4YkdYeVdodk5uVk9RRzVxOFlhcE9B?oc=5",
-          "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "summary": "What Does a DevOps Engineer Do? A 2027 Career Guide Coursera"
         },
         {
           "title": "US visa holders are fed up and leaving tech jobs - Taipei Times",
@@ -37,6 +31,12 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9XeVRwWXJ0ZzVzNmw3eklTY05RMWVLdFJ0U0RJb3lCSk14VDhVaFRKbGJlNDFuemRqRFJ4YnZ1WHl3MHM5YVNtaUJHYWxWTnVGOE85cUxKX1MtRnBIWWNuMjVFQkd1MXRZNjViclQ3VHN1bmF2Wl9Sd3ZLZVhjc1E5RzQ4M3ZmcHk3MTMyY3lGU05IMFp5Ny1hbWFvZjhNM3hzQVZqUV9jeVN3MVFaNG40SkU?oc=5",
           "published": "Fri, 20 Nov 2026 08:00:00 GMT",
           "summary": "H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs Bloomberg.com"
+        },
+        {
+          "title": "What Does a DevOps Engineer Do? A 2027 Career Guide - Coursera",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbXBER2ZzOEMtNFd3aFMtT1ZBbUJieHo5b2ZxZmJnSWYxd2FtRVA2X1QycXRYc3k4VWZ1QnpYc3Zlc0RWeEphcUczSzl4YkdYeVdodk5uVk9RRzVxOFlhcE9B?oc=5",
+          "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "summary": "What Does a DevOps Engineer Do? A 2027 Career Guide Coursera"
         }
       ],
       "error": "",
@@ -77,7 +77,7 @@
         {
           "title": "Top 10 Best Coding Bootcamps In India In 2027 - inventiva.co.in",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0Y0Y0UyeXRQbkZ0Yi1ITFlMNWJqSEh1R0t0Qk1ERTlFN25KcEp3SkN5R3F5UmJXTjFhWDh5MEV3TUY5QUIzcER5Y2dJOG9HOWVGSHRrUmFZUFhPOS05TnF5bFpjajBZbkhYZGNjQ1dLZk9GZmlDT2xLWjllSF9TWlJ3OHFsODN6?oc=5",
-          "published": "Wed, 25 Nov 2026 17:58:18 GMT",
+          "published": "Mon, 16 Nov 2026 05:32:02 GMT",
           "summary": "Top 10 Best Coding Bootcamps In India In 2027 inventiva.co.in"
         }
       ],
@@ -98,7 +98,7 @@
         {
           "title": "21 Companies Hiring Java Software Engineers - Built In",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwdGhSN2g0NVpFNFVtR1VURGhVMEtZSC1HQjk3OVJjSkwzMktiSDVpcER6eDdVQkhPQkw4SERkbU5QZXRpQW9MN0s4ZGtKOHhhcWQxd05oUXVRV3VFYmVMU1hhWlRPNlN3anNpUDVwOC1WR0g5Q1FITw?oc=5",
-          "published": "Tue, 01 Dec 2026 22:11:13 GMT",
+          "published": "Tue, 01 Dec 2026 22:11:46 GMT",
           "summary": "21 Companies Hiring Java Software Engineers Built In"
         },
         {
@@ -112,12 +112,6 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPbE9tX0FianFVRnp3X01VMExFazFlYmg5eElYNGxfUGc0QkRTN2JBUFpocVVNTnJBbVlpWDFTaXYtRjY5eEFjQVFpSXl4NlJBX040cTRXcDk0eExXVmQtU2pKdjc0d1Y2?oc=5",
           "published": "Fri, 20 Nov 2026 08:00:00 GMT",
           "summary": "Best Paying IT Jobs in India 2027: Top 10 Careers Jaro Education"
-        },
-        {
-          "title": "Top 10 Best Coding Bootcamps In India In 2027 - inventiva.co.in",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0Y0Y0UyeXRQbkZ0Yi1ITFlMNWJqSEh1R0t0Qk1ERTlFN25KcEp3SkN5R3F5UmJXTjFhWDh5MEV3TUY5QUIzcER5Y2dJOG9HOWVGSHRrUmFZUFhPOS05TnF5bFpjajBZbkhYZGNjQ1dLZk9GZmlDT2xLWjllSF9TWlJ3OHFsODN6?oc=5",
-          "published": "Wed, 25 Nov 2026 17:58:18 GMT",
-          "summary": "Top 10 Best Coding Bootcamps In India In 2027 inventiva.co.in"
         }
       ],
       "error": "",
@@ -157,5 +151,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 14
+  "news_item_count": 13
 }
