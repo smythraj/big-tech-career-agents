@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-07T12:17:29+00:00 UTC
+Updated: 2026-12-08T13:45:00+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -14,16 +14,16 @@ Official search page responded. This does not confirm that any specific role is 
 
 Source: https://news.google.com/rss/search?q=Google%20software%20engineer%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en
 
+- [AI reshapes IIT placements, cuts traditional software jobs - The Economic Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHlWS2pXV0dFTU1SSDFDZ2g0cENJQjNoX1NrZndhck9HUzBjVkEzWHZMMEpmMVg5dTFIcHhNTENrYzhFVWV2X1Y0WFhwN2gxQmtDdmxCOFNLTnlGRzVnTjhIaGRpWmQ1SFhvSThVOUpBUmlLejlFRWs4VXZsNWRURW9Ra3duQWQwdDZBWnpLMV9Zb1ZsRFRDa1BRMnoxaG9SQ01MVnpKVFBmUi1VOXVtTnZVX2ZVMWxWczJSUThqSV9PUVJDTDJCQ25nZW1qSmpu0gHWAUFVX3lxTFAzSG9UclI2bmhxMGRRZHY3Y09ZU3U2b29JaTZpUDkzX0RPdWVjOFBuaDNpeGhpUzR4VVdtOU5FdFB2OWdzMVBtYnBfVkw4Y3FTNVRQVENyRUZld1ZUSlJwbWgtckt1UXdvWVRDN2hFVE1wa2lKN19RMUI5VmZhQllJSmZpZmJwNGx2Z056Q0hLdFk0azdtd1l6aldVZnhJVW8yWS1DLUlBUGdwZTNsRjlJQVd5TFBUMExfMnZySEFqeGhMNHdyMzFqSW5xMEFvUFpJd0U1R3c?oc=5) — Sat, 05 Dec 2026 18:23:18 GMT
+  AI reshapes IIT placements, cuts traditional software jobs The Economic Times
 - [Google breaks silence on India layoff rumours, reveals how many jobs were actually cut - The Times of India](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1poaU04ZDExQUNHYXg0ZmhYcXNBTzlOeTNKN0tDWndNczg5N2dWOGZmenJXTnIxVkF0Z05xd215MnRoYnZXMjdzaExjUjBLY1hvZ01xWUVFUWNQaXk3Q1huVGtSWU5YeUhDT09tbUlsQlZ4QjZSQ2J6VUdkUEM0YzlMcWEwT3l0dGZYNTU4c0EyR090TTd5WWE5dkl0Vmp6R3pGSG5KSm5Cd0VHWjdhaWtjZmJDbEtXS29SLWwwWktMMWsxbldOcXRLcUJlaXpSOEhud1I0ZU4wWlM4Szd1Y1lGSEZseGdHZ2JlcXpzWHhEb1NlekHSAfsBQVVfeXFMTTJaSG10T3NCTmNldFZGVk1NOWZFTWFVaDBReTZLTnRWTXFfdEdKTElIUTZQc2J0Szc1V1Vlb2ctNXhtR0podjBRUlNBY1lMUUNfWVJvYzZtZjhBTlpGbU1oZld4R0QyT2prVkxYSlU4b1I3cnFsUWtZX21SV25nSGpmWndXempfMERxSlU2b211aUh3WkduczRRWjZsWW9BQlJGWF9KOHdoRjFiY0NDcjVnM3hsNFNRb2lKOWJyTTV5MTRGdmxSRkpzVGJfc3NiYzZsS29RZjJJNWtEMXoyVVM3V1JJQnRhaE56WHpUZ3BjQ3JMdWRiZjl5RE0?oc=5) — Tue, 24 Nov 2026 08:00:00 GMT
   Google breaks silence on India layoff rumours, reveals how many jobs were actually cut The Times of India
 - [US visa holders are fed up and leaving tech jobs - Taipei Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE5maHVmNnI0Qlo3dmtuT3ZqQnE1Ri0xSHcybUFtWUZ3VHJXbmdxdTNoZXRIdHVtTmxibUI5c09QeG5JbGdPRnktZEVfemZVTEtUamhPYi1PZE5FaW4wVnZNazFnd1d4ZWdfXzNFaEU2UDJMTlhKZVE?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
   US visa holders are fed up and leaving tech jobs Taipei Times
-- [H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs - Bloomberg](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9XeVRwWXJ0ZzVzNmw3eklTY05RMWVLdFJ0U0RJb3lCSk14VDhVaFRKbGJlNDFuemRqRFJ4YnZ1WHl3MHM5YVNtaUJHYWxWTnVGOE85cUxKX1MtRnBIWWNuMjVFQkd1MXRZNjViclQ3VHN1bmF2Wl9Sd3ZLZVhjc1E5RzQ4M3ZmcHk3MTMyY3lGU05IMFp5Ny1hbWFvZjhNM3hzQVZqUV9jeVN3MVFaNG40SkU?oc=5) — Fri, 20 Nov 2026 08:00:00 GMT
-  H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs Bloomberg
 - [‘Golden Prison’: Indian Google engineer leaves US after six years on H-1B visa - The Indian Express](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVl6dDhjazhnSEtpNDUxeDNjYV9BbHJoeDZUUUxFSGlOUHY3cmplX2YtSldyclNLR3ZDNTF1TVFaNUU3c2hZaUgzemwyTVFTR0daLWxrRkJ5TWpVZDRJRk1uNEYyaE1heExVMkx4dUVmNzV6WFVseDBoWS15UUEzUV9hS0hfakRtazloRVhwOTBBZ24tT0ZNT2ZTcndjNU1JLXg5aS04YWV0WmdXLUdraS1IUVoyOWltNmxWXzZsTmvSAccBQVVfeXFMUEN5Njc0Z2RYUXpuckstcFNhNldoWjFzcmpqUGlBVWdWVkY2bVhvZG03NkZHdlJ4c0QwSjFEUzFRRlVSdnVKelNES2ZyMnFhNzVlN1FUMk9MbnpVR01ZSm1qZ0lCVVNrcGFGQWY2RURyZmdTNU1tOVg2dnE4NGlESXUzVlBRel9LZ3lLeWl5NGktMVNXM0VnMWppMDR6eFpEdjllQlVSMFZRUUo0M0MtUW8zQ2d5RTFsaFBFMXUyLUxKaFJERF8zMA?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
   ‘Golden Prison’: Indian Google engineer leaves US after six years on H-1B visa The Indian Express
-- [What Does a DevOps Engineer Do? A 2027 Career Guide - Coursera](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbXBER2ZzOEMtNFd3aFMtT1ZBbUJieHo5b2ZxZmJnSWYxd2FtRVA2X1QycXRYc3k4VWZ1QnpYc3Zlc0RWeEphcUczSzl4YkdYeVdodk5uVk9RRzVxOFlhcE9B?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  What Does a DevOps Engineer Do? A 2027 Career Guide Coursera
+- [H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRm9XeVRwWXJ0ZzVzNmw3eklTY05RMWVLdFJ0U0RJb3lCSk14VDhVaFRKbGJlNDFuemRqRFJ4YnZ1WHl3MHM5YVNtaUJHYWxWTnVGOE85cUxKX1MtRnBIWWNuMjVFQkd1MXRZNjViclQ3VHN1bmF2Wl9Sd3ZLZVhjc1E5RzQ4M3ZmcHk3MTMyY3lGU05IMFp5Ny1hbWFvZjhNM3hzQVZqUV9jeVN3MVFaNG40SkU?oc=5) — Fri, 20 Nov 2026 08:00:00 GMT
+  H-1B Visa Workers Are Fed Up and Abandoning American Tech Jobs Bloomberg.com
 
 ## Google engineering and hiring updates
 
@@ -31,10 +31,6 @@ Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20sof
 
 - [9 Artificial Intelligence Jobs to Explore in 2027 - Coursera](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S3ZweldPSTduY1JDa0R5cXJ5NXhISjBVakp1NWhFTC1DMnl4MlVRZFJfVGlqZjJNSjRYV3JiUVp5TXhYUFlFd2V2Q3ZscXdOTHdmbnJEMDV3TWRSZFl6YmVNVVEtSzJ2a1pTbzlnNA?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   9 Artificial Intelligence Jobs to Explore in 2027 Coursera
-- [US visa holders are fed up and leaving tech jobs - Taipei Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE5maHVmNnI0Qlo3dmtuT3ZqQnE1Ri0xSHcybUFtWUZ3VHJXbmdxdTNoZXRIdHVtTmxibUI5c09QeG5JbGdPRnktZEVfemZVTEtUamhPYi1PZE5FaW4wVnZNazFnd1d4ZWdfXzNFaEU2UDJMTlhKZVE?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
-  US visa holders are fed up and leaving tech jobs Taipei Times
-- [I'm an ex-Googler who became a forward deployed engineer. Here's why I feel it was the right career move. - Business Insider](https://news.google.com/rss/articles/CBMihwFBVV95cUxORXc5SFpTMVhra1Q0di1RdEVaejFkdTc1NUd2SW9NQXd3blRvZnZzanBIWU5FbHJMODZSSnpRYUtMS1YyU05lcmJsb25Nd0dzRjEzQk9TTkhQUy1DYkxCM0YtemJ3dU95UlVXTGpiRl9ReUdpZUNZRWtLZ2VEcGd2Rk9vSEhnUzA?oc=5) — Sat, 21 Nov 2026 08:00:00 GMT
-  I'm an ex-Googler who became a forward deployed engineer. Here's why I feel it was the right career move. Business Insider
 
 ## Software engineering interview preparation
 
