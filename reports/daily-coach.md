@@ -1,16 +1,16 @@
 # Daily Study Coach
 
-Generated: 2026-12-06T22:26:47+00:00 UTC
+Generated: 2026-12-08T04:33:08+00:00 UTC
 
 > Free deterministic coaching mode. No OpenAI API key is needed. Tasks and examples are prepared from a built-in curriculum; progress is only personalized when private Gist sync is configured.
 
 ## Today's Java DSA challenge
 
-**Binary Search** · Pattern: Binary search
+**Valid Parentheses** · Pattern: Stack
 
-State the loop invariant and test boundaries.
+Handle mismatched closing brackets and empty input.
 
-Practice link: https://leetcode.com/problems/binary-search/
+Practice link: https://leetcode.com/problems/valid-parentheses/
 
 ## 90-minute plan
 
@@ -33,4 +33,4 @@ No private cloud progress was available to this run. Configure private Gist sync
 
 ## Next action
 
-Start a 35-minute timed attempt on [Binary Search](https://leetcode.com/problems/binary-search/). Do not mark it complete until you have solved and tested it.
+Start a 35-minute timed attempt on [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/). Do not mark it complete until you have solved and tested it.
