@@ -1,6 +1,6 @@
 # System Design Coach
 
-Generated: 2026-12-03T17:05:30+00:00 UTC
+Generated: 2026-12-10T05:33:48+00:00 UTC
 
 > Free deterministic coaching mode. No OpenAI API key is needed. Tasks and examples are prepared from a built-in curriculum; progress is only personalized when private Gist sync is configured.
 
