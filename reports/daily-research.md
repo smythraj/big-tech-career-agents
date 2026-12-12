@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-11T18:47:33+00:00 UTC
+Updated: 2026-12-12T17:28:44+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -20,10 +20,10 @@ Source: https://news.google.com/rss/search?q=Google%20software%20engineer%20jobs
   US visa holders are fed up and leaving tech jobs Taipei Times
 - [‘Golden Prison’: Indian Google engineer leaves US after six years on H-1B visa - The Indian Express](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVl6dDhjazhnSEtpNDUxeDNjYV9BbHJoeDZUUUxFSGlOUHY3cmplX2YtSldyclNLR3ZDNTF1TVFaNUU3c2hZaUgzemwyTVFTR0daLWxrRkJ5TWpVZDRJRk1uNEYyaE1heExVMkx4dUVmNzV6WFVseDBoWS15UUEzUV9hS0hfakRtazloRVhwOTBBZ24tT0ZNT2ZTcndjNU1JLXg5aS04YWV0WmdXLUdraS1IUVoyOWltNmxWXzZsTmvSAccBQVVfeXFMUEN5Njc0Z2RYUXpuckstcFNhNldoWjFzcmpqUGlBVWdWVkY2bVhvZG03NkZHdlJ4c0QwSjFEUzFRRlVSdnVKelNES2ZyMnFhNzVlN1FUMk9MbnpVR01ZSm1qZ0lCVVNrcGFGQWY2RURyZmdTNU1tOVg2dnE4NGlESXUzVlBRel9LZ3lLeWl5NGktMVNXM0VnMWppMDR6eFpEdjllQlVSMFZRUUo0M0MtUW8zQ2d5RTFsaFBFMXUyLUxKaFJERF8zMA?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
   ‘Golden Prison’: Indian Google engineer leaves US after six years on H-1B visa The Indian Express
+- ['Why I Left Google', read 650-word-long resignation letter of Google's senior software engineer who is leaving the company after 14 years - The Times of India](https://news.google.com/rss/articles/CBMivAJBVV95cUxPZzVLR0tkX0lnWnhWMEE0ZFA4a01ZNEx1MVVVaVM5RHpDWUFtc0NEQ3hjR3pNdlNrcW14LXhMLVdkelZLdUlLcHR2T2YyeVJQa0ZxVHRLbnFaZXhsNjZZOExpazdsVkI2WkpCVERtbk5MNjVicXJBemZpa1JTaXF4VUlJVUxhNkstZ1NVdnlCOEVrV0k1WWF0M3F5YWsxYmtCdDRWaUxscTBHN2Y2SmRVam03YkpUcHdoWEVhblFBc1oyOURjbWJ2TmlxQU12TzZmVk4yejJYOEpQUncwQmpLRjlGV090WXdPcjJaU3hONkFHWUs2SF9MT1I1WkgtYTA2eUxyLWlFempReEFxMHlEOVF4YUh6ck93TXl6U3h0SkNlXzVRZU9hajdxbjd1WnNqMHh4RWFCMkM1UjdM?oc=5) — Fri, 11 Dec 2026 04:17:00 GMT
+  'Why I Left Google', read 650-word-long resignation letter of Google's senior software engineer who is leaving the company after 14 years The Times of India
 - [72% of India’s tech workers would switch careers tomorrow if they could: Survey - ETHRWorld.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeTZxU2tKYm9ZdnNuOVBBMnpYMmVST2VMRVpSWXIxb2ZUbHRuSXMzU3VuREdzT0h2eWkwUVRrUmxHaV9SVkhjd0d1Zl90RHA5MUVBeTNxVTBWZkpZc1VPNy16dDNuUVZUMm9PdllwVGJiRFVaV3NTeG5IbExqX2dNblFvbEJ4SzBnZDV3cW82UmRzVlVfUk00WGlXLXpldDMwcXlER1VtYllkQkMxQm9EVVRVTllkVk1aVUlEZVRxU29tcl9FLU42TWh5LTVoY19aalAzUmFIUFRzZDMzWi1ENm01TVItQdIB6wFBVV95cUxPSzVPamY1ZTZVX2NpdWxsV3Q1aWFBX3NfbmJzNEM1Uzk0SWFjb3BDZjA4SzluRnktVEU2ZTh6YW83RmU5WkVGejE1cDdWZVZLRWlCNHJGSGVnYjdXRXFQQmg1YlFXUWNPX1djZV9TVWQ2cXpZNnVpZDhPU2h0M1dBbGkwc0E1S1dnT285N1BmanhJTndrQWV2d2pfZjBRRWVLTFh5eXBSSVpsUnNvcjc0R0wtRGMwZHFQQm81QjgtNS1pMU9oSjQ3UEFpRmQyS2g0aGxLTGV3NlUyb1JZekp3OHR6aU1RdGdjV1JF?oc=5) — Mon, 23 Nov 2026 07:05:38 GMT
   72% of India’s tech workers would switch careers tomorrow if they could: Survey ETHRWorld.com
-- [What Does a DevOps Engineer Do? A 2027 Career Guide - Coursera](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbXBER2ZzOEMtNFd3aFMtT1ZBbUJieHo5b2ZxZmJnSWYxd2FtRVA2X1QycXRYc3k4VWZ1QnpYc3Zlc0RWeEphcUczSzl4YkdYeVdodk5uVk9RRzVxOFlhcE9B?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  What Does a DevOps Engineer Do? A 2027 Career Guide Coursera
 
 ## Google engineering and hiring updates
 
@@ -31,6 +31,10 @@ Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20sof
 
 - [9 Artificial Intelligence Jobs to Explore in 2027 - Coursera](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S3ZweldPSTduY1JDa0R5cXJ5NXhISjBVakp1NWhFTC1DMnl4MlVRZFJfVGlqZjJNSjRYV3JiUVp5TXhYUFlFd2V2Q3ZscXdOTHdmbnJEMDV3TWRSZFl6YmVNVVEtSzJ2a1pTbzlnNA?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   9 Artificial Intelligence Jobs to Explore in 2027 Coursera
+- [US visa holders are fed up and leaving tech jobs - Taipei Times](https://news.google.com/rss/articles/CBMidkFVX3lxTE5maHVmNnI0Qlo3dmtuT3ZqQnE1Ri0xSHcybUFtWUZ3VHJXbmdxdTNoZXRIdHVtTmxibUI5c09QeG5JbGdPRnktZEVfemZVTEtUamhPYi1PZE5FaW4wVnZNazFnd1d4ZWdfXzNFaEU2UDJMTlhKZVE?oc=5) — Sun, 22 Nov 2026 08:00:00 GMT
+  US visa holders are fed up and leaving tech jobs Taipei Times
+- [I earn over $400,000 at Google as an electrical engineer. AI is making my job more hands-on, not less. - Business Insider](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVNXMTZNUExOOUtsRXl1cHhZRWNVdm9xREk1ZmdYbTlBYUZmSHlFbWcxaENueUk4cVdyNlBkSm9mNHZnRmxFTzhnMm5qSDF2aXJNZjI4SjZ1OGw1NFZud1VwNTRuNm94eHEyaEdVQV9tb2xPbm5hcnN2Rk41MTVfbVNfS1JHUUZfcEVILUpYT05oYjBxYjhqSVFXUk9qdlNHVEU2cFJVZzI?oc=5) — Sun, 29 Nov 2026 08:00:00 GMT
+  I earn over $400,000 at Google as an electrical engineer. AI is making my job more hands-on, not less. Business Insider
 
 ## Software engineering interview preparation
 
@@ -38,8 +42,6 @@ Source: https://news.google.com/rss/search?q=software%20engineering%20interview%
 
 - [8 In-Demand IT Skills to Boost Your Resume in 2027 - Coursera](https://news.google.com/rss/articles/CBMicEFVX3lxTE5pbzdudXA5OUZEa0lYQXkwMExHbkdPTTNVaklycFZPNVIyQTY0alQ4OGx5NUNDMGJzRmlPeHhNWEp1Rkg2RlI2VkhZOFdDY3Nrc3dfX2dNTTYxVHFmbFoybVppcDVRNVQzOEY1NVE2aGI?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   8 In-Demand IT Skills to Boost Your Resume in 2027 Coursera
-- [Software Testing with AI Bootcamp Overview: What You'll Learn in 4 Days - PW](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yejQySC1taXRSVFFydExRSmt5NXJxNGRlRlN0R0s4TnF0Tnkza2plTjNHaTRPVzJJSDlkVmhYVno3cURuTTRpWTk2bWR0bGR5Q21yZWFzbnptSTdMZmxOeGk2MkZRRGRfdjZ4RnEzOFJ3Mm9EVVdn?oc=5) — Thu, 10 Dec 2026 12:54:16 GMT
-  Software Testing with AI Bootcamp Overview: What You'll Learn in 4 Days PW
 - [Software Testing with AI Bootcamp Fees: Price and What's Included - PW](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5) — Thu, 10 Dec 2026 12:54:15 GMT
   Software Testing with AI Bootcamp Fees: Price and What's Included PW
 
