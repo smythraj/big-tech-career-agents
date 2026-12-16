@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-15T22:19:19+00:00 UTC
+Updated: 2026-12-16T13:48:13+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -14,32 +14,32 @@ Official search page responded. This does not confirm that any specific role is 
 
 Source: https://news.google.com/rss/search?q=Google%20software%20engineer%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en
 
-- [AI reshapes IIT placements, cuts traditional software jobs - The Economic Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHlWS2pXV0dFTU1SSDFDZ2g0cENJQjNoX1NrZndhck9HUzBjVkEzWHZMMEpmMVg5dTFIcHhNTENrYzhFVWV2X1Y0WFhwN2gxQmtDdmxCOFNLTnlGRzVnTjhIaGRpWmQ1SFhvSThVOUpBUmlLejlFRWs4VXZsNWRURW9Ra3duQWQwdDZBWnpLMV9Zb1ZsRFRDa1BRMnoxaG9SQ01MVnpKVFBmUi1VOXVtTnZVX2ZVMWxWczJSUThqSV9PUVJDTDJCQ25nZW1qSmpu0gHWAUFVX3lxTFAzSG9UclI2bmhxMGRRZHY3Y09ZU3U2b29JaTZpUDkzX0RPdWVjOFBuaDNpeGhpUzR4VVdtOU5FdFB2OWdzMVBtYnBfVkw4Y3FTNVRQVENyRUZld1ZUSlJwbWgtckt1UXdvWVRDN2hFVE1wa2lKN19RMUI5VmZhQllJSmZpZmJwNGx2Z056Q0hLdFk0azdtd1l6aldVZnhJVW8yWS1DLUlBUGdwZTNsRjlJQVd5TFBUMExfMnZySEFqeGhMNHdyMzFqSW5xMEFvUFpJd0U1R3c?oc=5) — Sun, 06 Dec 2026 08:00:00 GMT
-  AI reshapes IIT placements, cuts traditional software jobs The Economic Times
 - [What Does a DevOps Engineer Do? A 2027 Career Guide - Coursera](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KbXBER2ZzOEMtNFd3aFMtT1ZBbUJieHo5b2ZxZmJnSWYxd2FtRVA2X1QycXRYc3k4VWZ1QnpYc3Zlc0RWeEphcUczSzl4YkdYeVdodk5uVk9RRzVxOFlhcE9B?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   What Does a DevOps Engineer Do? A 2027 Career Guide Coursera
 - [7 High-Income Skills Worth Learning in 2027 - Coursera](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTHdtWWlTdl80Z0szUGZDenBZcDN4U2VUWmJzbDFqSEQ5b2lmYVMyWVphQzMxQnJZTEJwM1lPUExEQm41TnFUaTJvTmhOR1ptX2RRdnNkSXpybEJCSWQwcV9VdGVmZw?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   7 High-Income Skills Worth Learning in 2027 Coursera
 - [Google STEP Internship 2026: Last Date to Apply - PW](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRlZXcktmc1B1SnpqSW1VUmhZVFVTU1ZxNHlzRmVLQ1FWOXVyY2xSdE4tSGw3WXFqUTVNenZ6aHZfckVNX3IyblFNbkpBaGNfT09PWnBWa3dveXhWTF9aTWphQkhVdXFhUnlfci1wTGlaM0IzM3BrRkM0aVdvUndoMEtSYTZEVGc?oc=5) — Sat, 28 Nov 2026 08:00:00 GMT
   Google STEP Internship 2026: Last Date to Apply PW
-- [10 Essential IT Certifications for 2027 - Coursera](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT05HaFpvbjIzaDdKdFF0ajdaME5NN3V1a21sNWllZ295YXFQdHM3THc3cEZpd0R3c3hGbWNUSVd6amZycVJEQzkyZ3dQMUJKQjZFRFhvdTJDRFE1UVBvWWJmaGZ3a05vOHVFM05adUwyUHpaTG9sR2pJdFB6d1J6Qmppa2dzY3VmczU0dUYwdTlMUzg?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
-  10 Essential IT Certifications for 2027 Coursera
+- [AI reshapes IIT placements, cuts traditional software jobs - The Economic Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHlWS2pXV0dFTU1SSDFDZ2g0cENJQjNoX1NrZndhck9HUzBjVkEzWHZMMEpmMVg5dTFIcHhNTENrYzhFVWV2X1Y0WFhwN2gxQmtDdmxCOFNLTnlGRzVnTjhIaGRpWmQ1SFhvSThVOUpBUmlLejlFRWs4VXZsNWRURW9Ra3duQWQwdDZBWnpLMV9Zb1ZsRFRDa1BRMnoxaG9SQ01MVnpKVFBmUi1VOXVtTnZVX2ZVMWxWczJSUThqSV9PUVJDTDJCQ25nZW1qSmpu0gHWAUFVX3lxTFAzSG9UclI2bmhxMGRRZHY3Y09ZU3U2b29JaTZpUDkzX0RPdWVjOFBuaDNpeGhpUzR4VVdtOU5FdFB2OWdzMVBtYnBfVkw4Y3FTNVRQVENyRUZld1ZUSlJwbWgtckt1UXdvWVRDN2hFVE1wa2lKN19RMUI5VmZhQllJSmZpZmJwNGx2Z056Q0hLdFk0azdtd1l6aldVZnhJVW8yWS1DLUlBUGdwZTNsRjlJQVd5TFBUMExfMnZySEFqeGhMNHdyMzFqSW5xMEFvUFpJd0U1R3c?oc=5) — Sun, 06 Dec 2026 08:00:00 GMT
+  AI reshapes IIT placements, cuts traditional software jobs The Economic Times
 
 ## Google engineering and hiring updates
 
 Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20software%20careers&hl=en-IN&gl=IN&ceid=IN:en
 
+- [AI reshapes IIT placements, cuts traditional software jobs - The Economic Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHlWS2pXV0dFTU1SSDFDZ2g0cENJQjNoX1NrZndhck9HUzBjVkEzWHZMMEpmMVg5dTFIcHhNTENrYzhFVWV2X1Y0WFhwN2gxQmtDdmxCOFNLTnlGRzVnTjhIaGRpWmQ1SFhvSThVOUpBUmlLejlFRWs4VXZsNWRURW9Ra3duQWQwdDZBWnpLMV9Zb1ZsRFRDa1BRMnoxaG9SQ01MVnpKVFBmUi1VOXVtTnZVX2ZVMWxWczJSUThqSV9PUVJDTDJCQ25nZW1qSmpu0gHWAUFVX3lxTFAzSG9UclI2bmhxMGRRZHY3Y09ZU3U2b29JaTZpUDkzX0RPdWVjOFBuaDNpeGhpUzR4VVdtOU5FdFB2OWdzMVBtYnBfVkw4Y3FTNVRQVENyRUZld1ZUSlJwbWgtckt1UXdvWVRDN2hFVE1wa2lKN19RMUI5VmZhQllJSmZpZmJwNGx2Z056Q0hLdFk0azdtd1l6aldVZnhJVW8yWS1DLUlBUGdwZTNsRjlJQVd5TFBUMExfMnZySEFqeGhMNHdyMzFqSW5xMEFvUFpJd0U1R3c?oc=5) — Sun, 06 Dec 2026 08:00:00 GMT
+  AI reshapes IIT placements, cuts traditional software jobs The Economic Times
 - [9 Artificial Intelligence Jobs to Explore in 2027 - Coursera](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S3ZweldPSTduY1JDa0R5cXJ5NXhISjBVakp1NWhFTC1DMnl4MlVRZFJfVGlqZjJNSjRYV3JiUVp5TXhYUFlFd2V2Q3ZscXdOTHdmbnJEMDV3TWRSZFl6YmVNVVEtSzJ2a1pTbzlnNA?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   9 Artificial Intelligence Jobs to Explore in 2027 Coursera
 - [I earn over $400,000 at Google as an electrical engineer. AI is making my job more hands-on, not less. - Business Insider](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVNXMTZNUExOOUtsRXl1cHhZRWNVdm9xREk1ZmdYbTlBYUZmSHlFbWcxaENueUk4cVdyNlBkSm9mNHZnRmxFTzhnMm5qSDF2aXJNZjI4SjZ1OGw1NFZud1VwNTRuNm94eHEyaEdVQV9tb2xPbm5hcnN2Rk41MTVfbVNfS1JHUUZfcEVILUpYT05oYjBxYjhqSVFXUk9qdlNHVEU2cFJVZzI?oc=5) — Sun, 29 Nov 2026 08:00:00 GMT
   I earn over $400,000 at Google as an electrical engineer. AI is making my job more hands-on, not less. Business Insider
-- [AI reshapes IIT placements, cuts traditional software jobs - The Economic Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHlWS2pXV0dFTU1SSDFDZ2g0cENJQjNoX1NrZndhck9HUzBjVkEzWHZMMEpmMVg5dTFIcHhNTENrYzhFVWV2X1Y0WFhwN2gxQmtDdmxCOFNLTnlGRzVnTjhIaGRpWmQ1SFhvSThVOUpBUmlLejlFRWs4VXZsNWRURW9Ra3duQWQwdDZBWnpLMV9Zb1ZsRFRDa1BRMnoxaG9SQ01MVnpKVFBmUi1VOXVtTnZVX2ZVMWxWczJSUThqSV9PUVJDTDJCQ25nZW1qSmpu0gHWAUFVX3lxTFAzSG9UclI2bmhxMGRRZHY3Y09ZU3U2b29JaTZpUDkzX0RPdWVjOFBuaDNpeGhpUzR4VVdtOU5FdFB2OWdzMVBtYnBfVkw4Y3FTNVRQVENyRUZld1ZUSlJwbWgtckt1UXdvWVRDN2hFVE1wa2lKN19RMUI5VmZhQllJSmZpZmJwNGx2Z056Q0hLdFk0azdtd1l6aldVZnhJVW8yWS1DLUlBUGdwZTNsRjlJQVd5TFBUMExfMnZySEFqeGhMNHdyMzFqSW5xMEFvUFpJd0U1R3c?oc=5) — Sun, 06 Dec 2026 08:00:00 GMT
-  AI reshapes IIT placements, cuts traditional software jobs The Economic Times
 
 ## Software engineering interview preparation
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
+- [8 In-Demand IT Skills to Boost Your Resume in 2027 - Coursera](https://news.google.com/rss/articles/CBMicEFVX3lxTE5pbzdudXA5OUZEa0lYQXkwMExHbkdPTTNVaklycFZPNVIyQTY0alQ4OGx5NUNDMGJzRmlPeHhNWEp1Rkg2RlI2VkhZOFdDY3Nrc3dfX2dNTTYxVHFmbFoybVppcDVRNVQzOEY1NVE2aGI?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
+  8 In-Demand IT Skills to Boost Your Resume in 2027 Coursera
 - [Software Testing with AI Bootcamp Fees: Price and What's Included - PW](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5) — Thu, 10 Dec 2026 12:54:15 GMT
   Software Testing with AI Bootcamp Fees: Price and What's Included PW
 
@@ -53,8 +53,8 @@ Source: https://news.google.com/rss/search?q=software%20engineer%20backend%20ful
   21 Companies Hiring Java Software Engineers Built In
 - [Build proof of work - The Hindu](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ndFJkWVpvUnJTXzk3Q0hnTTJWSjBlUHF2SDdxS19HTWdTWHVFWjVhdmh5ZEswejZpWEhieVo5MTU3aVVqQlBDN0U5MU51ek50ZGlDOThOQUhJSEVtc0M3UWlIUDlrdmhsbUI5RzlMZVBCaHhuWC1Md2xnaHF1WUXSAYYBQVVfeXFMT21CcGZkYURGWVFSaDlLVERNTXlvZWhzQkdDVHo4LUhLbEVFZFBMZTFtazVzMXRqNldsNW1NR3VOekt1VEowYll5Z2ZyWW9yOUNlQ0tUTVRxck9jaVdJN3p4TG96SUVDX1NfR0ZMaWY3bE9lVGwtYldxdU84MUdYV2FFQjB2d3c?oc=5) — Sat, 28 Nov 2026 08:00:00 GMT
   Build proof of work The Hindu
-- [💻 Austin Tech Roundup: Multiple High-Paying IT Roles Open Now - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWnRHZTl5QWxJYnVkSzVaMmtxSXo1dHc5U2R5bXRqNmxQeFZUcDRLUmJfS2VZUUFQV2tNUEVvUzl3OXozQVhUX2h0WFlSNVVuVExDNVd6bVRXa1JPbFRCS3Nod1dMNjBqSE5URzZmTTEyemRrTHptQV9sdmNYUnYwTTBmTFN4RjIwUjloNVViYUw2ekM3aDlleUVXN3VmUFNuN0hMVVRPT3htRGY1THN4UGFnOV9KX2s5VWpGMUlRYjU0V2xTZlNxdnpR?oc=5) — Sun, 06 Dec 2026 08:51:30 GMT
-  💻 Austin Tech Roundup: Multiple High-Paying IT Roles Open Now NewsBreak: Local News & Alerts
+- [Open software engineering roles steady, juniors scarce - IT Brief Australia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5) — Wed, 16 Dec 2026 04:28:54 GMT
+  Open software engineering roles steady, juniors scarce IT Brief Australia
 - [💻 Boston IT Roles with Multiple $150K+ Opportunities - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHVZVmJjMWNQb2lGQzJ0YjZOak53SVAyLTF3Z19MQWFjRUdzQThlc0RxaGdmOG1nQ1dkVEotMGdIcllKSlYzNmh5cUMzNU9JaVBzNTdyRjZ6Mm5zbWFWTXF5WkdVYTZQNlA1amNHY0czUjdsT1RoQThPLTlDM1R5endoWjZaYkNmeUhsRlJtb3N4RUFpNFowVmZHQWZLeU1fbEIzbF9ZaDBheDg4dVJNVFBFbnZCUFh0OFhFLQ?oc=5) — Thu, 10 Dec 2026 06:09:49 GMT
   💻 Boston IT Roles with Multiple $150K+ Opportunities NewsBreak: Local News & Alerts
 
