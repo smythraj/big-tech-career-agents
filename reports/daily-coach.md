@@ -1,16 +1,16 @@
 # Daily Study Coach
 
-Generated: 2026-12-17T19:53:40+00:00 UTC
+Generated: 2026-12-19T19:13:52+00:00 UTC
 
 > Free deterministic coaching mode. No OpenAI API key is needed. Tasks and examples are prepared from a built-in curriculum; progress is only personalized when private Gist sync is configured.
 
 ## Today's Java DSA challenge
 
-**Clone Graph** · Pattern: Graph traversal and map
+**Merge Intervals** · Pattern: Intervals
 
-Handle cycles with a visited-to-clone map.
+Sort by start and prove the merge condition.
 
-Practice link: https://leetcode.com/problems/clone-graph/
+Practice link: https://leetcode.com/problems/merge-intervals/
 
 ## 90-minute plan
 
@@ -33,4 +33,4 @@ No private cloud progress was available to this run. Configure private Gist sync
 
 ## Next action
 
-Start a 35-minute timed attempt on [Clone Graph](https://leetcode.com/problems/clone-graph/). Do not mark it complete until you have solved and tested it.
+Start a 35-minute timed attempt on [Merge Intervals](https://leetcode.com/problems/merge-intervals/). Do not mark it complete until you have solved and tested it.
