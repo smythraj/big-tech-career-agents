@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-19T08:44:29+00:00 UTC
+Updated: 2026-12-20T08:49:25+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -20,6 +20,8 @@ Source: https://news.google.com/rss/search?q=Google%20software%20engineer%20jobs
   What Does a DevOps Engineer Do? A 2027 Career Guide Coursera
 - [7 High-Income Skills Worth Learning in 2027 - Coursera](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTHdtWWlTdl80Z0szUGZDenBZcDN4U2VUWmJzbDFqSEQ5b2lmYVMyWVphQzMxQnJZTEJwM1lPUExEQm41TnFUaTJvTmhOR1ptX2RRdnNkSXpybEJCSWQwcV9VdGVmZw?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   7 High-Income Skills Worth Learning in 2027 Coursera
+- [10 Essential IT Certifications for 2027 - Coursera](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT05HaFpvbjIzaDdKdFF0ajdaME5NN3V1a21sNWllZ295YXFQdHM3THc3cEZpd0R3c3hGbWNUSVd6amZycVJEQzkyZ3dQMUJKQjZFRFhvdTJDRFE1UVBvWWJmaGZ3a05vOHVFM05adUwyUHpaTG9sR2pJdFB6d1J6Qmppa2dzY3VmczU0dUYwdTlMUzg?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
+  10 Essential IT Certifications for 2027 Coursera
 
 ## Google engineering and hiring updates
 
@@ -31,13 +33,13 @@ Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20sof
   Software Engineer Career Path 2027: Overview, Jobs, and Pay Coursera
 - [9 Artificial Intelligence Jobs to Explore in 2027 - Coursera](https://news.google.com/rss/articles/CBMib0FVX3lxTE15S3ZweldPSTduY1JDa0R5cXJ5NXhISjBVakp1NWhFTC1DMnl4MlVRZFJfVGlqZjJNSjRYV3JiUVp5TXhYUFlFd2V2Q3ZscXdOTHdmbnJEMDV3TWRSZFl6YmVNVVEtSzJ2a1pTbzlnNA?oc=5) — Mon, 30 Nov 2026 08:00:00 GMT
   9 Artificial Intelligence Jobs to Explore in 2027 Coursera
-- [I earn over $400,000 at Google as an electrical engineer. AI is making my job more hands-on, not less. - Business Insider](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVNXMTZNUExOOUtsRXl1cHhZRWNVdm9xREk1ZmdYbTlBYUZmSHlFbWcxaENueUk4cVdyNlBkSm9mNHZnRmxFTzhnMm5qSDF2aXJNZjI4SjZ1OGw1NFZud1VwNTRuNm94eHEyaEdVQV9tb2xPbm5hcnN2Rk41MTVfbVNfS1JHUUZfcEVILUpYT05oYjBxYjhqSVFXUk9qdlNHVEU2cFJVZzI?oc=5) — Sun, 29 Nov 2026 08:00:00 GMT
-  I earn over $400,000 at Google as an electrical engineer. AI is making my job more hands-on, not less. Business Insider
 
 ## Software engineering interview preparation
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
+- [Is DSA Dead in the Age of AI? How Product Hiring Has Evolved - PW](https://news.google.com/rss/articles/CBMic0FVX3lxTE42MGVlM3BNLTBWMjRHbHFHMHZyRzBsSkd5OUJNeGpqR3c1QzF2NVlDaDc2a2xkRjZ3Z2E5aDI5TGNGdmdKMDdtMVdGTGRzLXM4dDRndVhBVUw3c2p1dDlkZV82SWE0TmFMSlBGRVNNSkJvczg?oc=5) — Wed, 02 Dec 2026 08:00:00 GMT
+  Is DSA Dead in the Age of AI? How Product Hiring Has Evolved PW
 - [DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap - PW](https://news.google.com/rss/articles/CBMia0FVX3lxTFByT0pPVEJlVGJteW5OVzZLZW8yWGRXWHVNRHg5ZktyOWFEcUQ2eTdGNGxRSDliMUtQSUlhdld1ekxpcTVUeDlqU3l4MF8wTFc4SkNEU0w5RjFTeW9aQ05iN1FQY2ZFNm4wZTMw?oc=5) — Fri, 04 Dec 2026 08:00:00 GMT
   DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap PW
 - [Software Testing with AI Bootcamp Fees: Price and What's Included - PW](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5) — Thu, 10 Dec 2026 12:54:15 GMT
