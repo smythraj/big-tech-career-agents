@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-21T09:51:18+00:00 UTC
+Updated: 2026-12-22T09:39:19+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -39,7 +39,10 @@ Source: https://news.google.com/rss/search?q=software%20engineering%20interview%
 
 Source: https://news.google.com/rss/search?q=software%20engineer%20backend%20full%20stack%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en
 
-No items could be retrieved on this run. Status: unavailable, error: HTTPError.
+- [Being good at your job isn’t enough anymore: What tech workers must learn for 2027 - The Financial Express](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU1ESERzTlFuQWVjVFhMeF9rT1l1UXNVQkw4ekFMNXB5M3NRWDFzZVZoQUV2THBWUWVIOU1oeG5KUWlSS3hDa001LW1TSmpLNUxwYWZfQVNoTHZVYmdlT0JTdnRxZnN6b2JJSTZtM3NxQUp4Ymg1bUlZMjlUdkRBMHp1T1JSWWZHNFBDa0pjRUJFX1pHS0xYT1BKTDNlQVJKMUZsc21PM09nQ1NHeGNoOV9jTHBtMzYxMlVtSnJRZ3hqalltbVNnLXNQTGE3YTDSAdYBQVVfeXFMTzVpQzlNZldKZ2hweUhhSi1ycG9Va05EUTBwTTVnb0R4clhkS0oydEU2ZUZKYnpDSGxRUXZFTDRpb2sxd08xQWptSU9ucEVvNF9GWDM4NkVrNXRDTjZFcXRSd180WjE0eDhMSG1XSWs3dm84Rkd0c2RLU3RTSkYwaGlqRERoTWZfUW1RenJRejRkZGtGWXRzMjlCQjVoRlNrNTNEZk1UdHlKSVdSQzVvQVB1d0xGcld0eUhnMUZvTjNTQVk2Z3lRS0pJZzk0Rl9XVjRPbFZFZw?oc=5) — Wed, 16 Dec 2026 23:48:20 GMT
+  Being good at your job isn’t enough anymore: What tech workers must learn for 2027 The Financial Express
+- [Open software engineering roles steady, juniors scarce - IT Brief Australia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5) — Wed, 16 Dec 2026 04:28:54 GMT
+  Open software engineering roles steady, juniors scarce IT Brief Australia
 
 ## Stable study resources
 
