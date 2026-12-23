@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T09:39:19+00:00",
+  "checked_at": "2026-12-23T09:17:34+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -38,12 +38,6 @@
       "source": "https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en",
       "status": "checked",
       "items": [
-        {
-          "title": "Is DSA Dead in the Age of AI? How Product Hiring Has Evolved - PW",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42MGVlM3BNLTBWMjRHbHFHMHZyRzBsSkd5OUJNeGpqR3c1QzF2NVlDaDc2a2xkRjZ3Z2E5aDI5TGNGdmdKMDdtMVdGTGRzLXM4dDRndVhBVUw3c2p1dDlkZV82SWE0TmFMSlBGRVNNSkJvczg?oc=5",
-          "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "summary": "Is DSA Dead in the Age of AI? How Product Hiring Has Evolved PW"
-        },
         {
           "title": "DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap - PW",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByT0pPVEJlVGJteW5OVzZLZW8yWGRXWHVNRHg5ZktyOWFEcUQ2eTdGNGxRSDliMUtQSUlhdld1ekxpcTVUeDlqU3l4MF8wTFc4SkNEU0w5RjFTeW9aQ05iN1FQY2ZFNm4wZTMw?oc=5",
@@ -115,5 +109,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 7
+  "news_item_count": 6
 }

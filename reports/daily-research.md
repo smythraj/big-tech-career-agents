@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-22T09:39:19+00:00 UTC
+Updated: 2026-12-23T09:17:34+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -28,8 +28,6 @@ Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20sof
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
-- [Is DSA Dead in the Age of AI? How Product Hiring Has Evolved - PW](https://news.google.com/rss/articles/CBMic0FVX3lxTE42MGVlM3BNLTBWMjRHbHFHMHZyRzBsSkd5OUJNeGpqR3c1QzF2NVlDaDc2a2xkRjZ3Z2E5aDI5TGNGdmdKMDdtMVdGTGRzLXM4dDRndVhBVUw3c2p1dDlkZV82SWE0TmFMSlBGRVNNSkJvczg?oc=5) — Wed, 02 Dec 2026 08:00:00 GMT
-  Is DSA Dead in the Age of AI? How Product Hiring Has Evolved PW
 - [DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap - PW](https://news.google.com/rss/articles/CBMia0FVX3lxTFByT0pPVEJlVGJteW5OVzZLZW8yWGRXWHVNRHg5ZktyOWFEcUQ2eTdGNGxRSDliMUtQSUlhdld1ekxpcTVUeDlqU3l4MF8wTFc4SkNEU0w5RjFTeW9aQ05iN1FQY2ZFNm4wZTMw?oc=5) — Fri, 04 Dec 2026 08:00:00 GMT
   DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap PW
 - [Software Testing with AI Bootcamp Fees: Price and What's Included - PW](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5) — Thu, 10 Dec 2026 12:54:15 GMT
