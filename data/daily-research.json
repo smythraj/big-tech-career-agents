@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T09:35:07+00:00",
+  "checked_at": "2026-12-25T09:38:46+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -38,12 +38,6 @@
       "source": "https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en",
       "status": "checked",
       "items": [
-        {
-          "title": "DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap - PW",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByT0pPVEJlVGJteW5OVzZLZW8yWGRXWHVNRHg5ZktyOWFEcUQ2eTdGNGxRSDliMUtQSUlhdld1ekxpcTVUeDlqU3l4MF8wTFc4SkNEU0w5RjFTeW9aQ05iN1FQY2ZFNm4wZTMw?oc=5",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "summary": "DSA vs AI in 2026: Hiring Rounds & College Coding Roadmap PW"
-        },
         {
           "title": "Software Testing with AI Bootcamp Fees: Price and What's Included - PW",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5",
@@ -109,5 +103,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 6
+  "news_item_count": 5
 }
