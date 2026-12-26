@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T09:38:46+00:00",
+  "checked_at": "2026-12-26T09:11:27+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -41,7 +41,7 @@
         {
           "title": "Software Testing with AI Bootcamp Fees: Price and What's Included - PW",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5",
-          "published": "Thu, 10 Dec 2026 12:54:15 GMT",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
           "summary": "Software Testing with AI Bootcamp Fees: Price and What's Included PW"
         }
       ],
@@ -53,12 +53,6 @@
       "source": "https://news.google.com/rss/search?q=software%20engineer%20backend%20full%20stack%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en",
       "status": "checked",
       "items": [
-        {
-          "title": "Being good at your job isn’t enough anymore: What tech workers must learn for 2027 - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU1ESERzTlFuQWVjVFhMeF9rT1l1UXNVQkw4ekFMNXB5M3NRWDFzZVZoQUV2THBWUWVIOU1oeG5KUWlSS3hDa001LW1TSmpLNUxwYWZfQVNoTHZVYmdlT0JTdnRxZnN6b2JJSTZtM3NxQUp4Ymg1bUlZMjlUdkRBMHp1T1JSWWZHNFBDa0pjRUJFX1pHS0xYT1BKTDNlQVJKMUZsc21PM09nQ1NHeGNoOV9jTHBtMzYxMlVtSnJRZ3hqalltbVNnLXNQTGE3YTDSAdYBQVVfeXFMTzVpQzlNZldKZ2hweUhhSi1ycG9Va05EUTBwTTVnb0R4clhkS0oydEU2ZUZKYnpDSGxRUXZFTDRpb2sxd08xQWptSU9ucEVvNF9GWDM4NkVrNXRDTjZFcXRSd180WjE0eDhMSG1XSWs3dm84Rkd0c2RLU3RTSkYwaGlqRERoTWZfUW1RenJRejRkZGtGWXRzMjlCQjVoRlNrNTNEZk1UdHlKSVdSQzVvQVB1d0xGcld0eUhnMUZvTjNTQVk2Z3lRS0pJZzk0Rl9XVjRPbFZFZw?oc=5",
-          "published": "Wed, 16 Dec 2026 23:48:20 GMT",
-          "summary": "Being good at your job isn’t enough anymore: What tech workers must learn for 2027 The Financial Express"
-        },
         {
           "title": "Open software engineering roles steady, juniors scarce - IT Brief Australia",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5",
@@ -103,5 +97,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 5
+  "news_item_count": 4
 }
