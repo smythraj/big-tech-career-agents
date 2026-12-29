@@ -1,6 +1,6 @@
 # Daily Study Coach
 
-Generated: 2026-12-29T00:15:53+00:00 UTC
+Generated: 2026-12-29T21:53:27+00:00 UTC
 
 > Free deterministic coaching mode. No OpenAI API key is needed. Tasks and examples are prepared from a built-in curriculum; progress is only personalized when private Gist sync is configured.
 
