@@ -1,16 +1,16 @@
 # Daily Study Coach
 
-Generated: 2026-12-27T19:56:35+00:00 UTC
+Generated: 2026-12-29T00:15:53+00:00 UTC
 
 > Free deterministic coaching mode. No OpenAI API key is needed. Tasks and examples are prepared from a built-in curriculum; progress is only personalized when private Gist sync is configured.
 
 ## Today's Java DSA challenge
 
-**Rotting Oranges** · Pattern: Multi-source BFS
+**Subarray Sum Equals K** · Pattern: Prefix sum + hash map
 
-Start BFS from all rotten cells and count minutes.
+Count prior prefix sums, including the initial zero prefix.
 
-Practice link: https://leetcode.com/problems/rotting-oranges/
+Practice link: https://leetcode.com/problems/subarray-sum-equals-k/
 
 ## 90-minute plan
 
@@ -33,4 +33,4 @@ No private cloud progress was available to this run. Configure private Gist sync
 
 ## Next action
 
-Start a 35-minute timed attempt on [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/). Do not mark it complete until you have solved and tested it.
+Start a 35-minute timed attempt on [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/). Do not mark it complete until you have solved and tested it.
