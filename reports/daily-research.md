@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-28T10:31:00+00:00 UTC
+Updated: 2026-12-29T10:10:50+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
