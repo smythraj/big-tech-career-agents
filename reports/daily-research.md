@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-29T10:10:50+00:00 UTC
+Updated: 2026-12-30T10:01:27+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -20,21 +20,19 @@ No items could be retrieved on this run. Status: checked.
 
 Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20software%20careers&hl=en-IN&gl=IN&ceid=IN:en
 
-No items could be retrieved on this run. Status: checked.
+No items could be retrieved on this run. Status: unavailable, error: HTTPError.
 
 ## Software engineering interview preparation
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
-- [Software Testing with AI Bootcamp Fees: Price and What's Included - PW](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5) — Thu, 10 Dec 2026 08:00:00 GMT
-  Software Testing with AI Bootcamp Fees: Price and What's Included PW
+No items could be retrieved on this run. Status: unavailable, error: HTTPError.
 
 ## India software engineering openings
 
 Source: https://news.google.com/rss/search?q=software%20engineer%20backend%20full%20stack%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en
 
-- [Open software engineering roles steady, juniors scarce - IT Brief Australia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5) — Wed, 16 Dec 2026 04:28:54 GMT
-  Open software engineering roles steady, juniors scarce IT Brief Australia
+No items could be retrieved on this run. Status: unavailable, error: HTTPError.
 
 ## Stable study resources
 

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T10:10:50+00:00",
+  "checked_at": "2026-12-30T10:01:27+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -14,40 +14,23 @@
     {
       "topic": "Google engineering and hiring updates",
       "source": "https://news.google.com/rss/search?q=Google%20engineering%20hiring%20software%20careers&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": "checked",
+      "status": "unavailable",
       "items": [],
-      "error": "",
-      "http_status": 200
+      "error": "HTTPError"
     },
     {
       "topic": "Software engineering interview preparation",
       "source": "https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": "checked",
-      "items": [
-        {
-          "title": "Software Testing with AI Bootcamp Fees: Price and What's Included - PW",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZdmhUUDQwWFR2X1pUcmcwLXFfUU1VVmYydXItSFFJLVFnS0xBUjRYZ2hFRWtocXJZbDFVcTJrbWc2ZUVORXExbzMxZ1YzcjdWTHduc3l6aF9DMUduc05xcDR5WXNYVndjUlE1SXRjeXpoQm5PcVhkUnZPMVljdw?oc=5",
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "summary": "Software Testing with AI Bootcamp Fees: Price and What's Included PW"
-        }
-      ],
-      "error": "",
-      "http_status": 200
+      "status": "unavailable",
+      "items": [],
+      "error": "HTTPError"
     },
     {
       "topic": "India software engineering openings",
       "source": "https://news.google.com/rss/search?q=software%20engineer%20backend%20full%20stack%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": "checked",
-      "items": [
-        {
-          "title": "Open software engineering roles steady, juniors scarce - IT Brief Australia",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5",
-          "published": "Wed, 16 Dec 2026 04:28:54 GMT",
-          "summary": "Open software engineering roles steady, juniors scarce IT Brief Australia"
-        }
-      ],
-      "error": "",
-      "http_status": 200
+      "status": "unavailable",
+      "items": [],
+      "error": "HTTPError"
     }
   ],
   "resources": [
@@ -83,5 +66,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 2
+  "news_item_count": 0
 }
