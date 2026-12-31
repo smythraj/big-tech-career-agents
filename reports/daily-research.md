@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-30T10:01:27+00:00 UTC
+Updated: 2026-12-31T09:55:46+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -20,19 +20,22 @@ No items could be retrieved on this run. Status: checked.
 
 Source: https://news.google.com/rss/search?q=Google%20engineering%20hiring%20software%20careers&hl=en-IN&gl=IN&ceid=IN:en
 
-No items could be retrieved on this run. Status: unavailable, error: HTTPError.
+No items could be retrieved on this run. Status: checked.
 
 ## Software engineering interview preparation
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
-No items could be retrieved on this run. Status: unavailable, error: HTTPError.
+No items could be retrieved on this run. Status: checked.
 
 ## India software engineering openings
 
 Source: https://news.google.com/rss/search?q=software%20engineer%20backend%20full%20stack%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en
 
-No items could be retrieved on this run. Status: unavailable, error: HTTPError.
+- [Open software engineering roles steady, juniors scarce - IT Brief Australia](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5) — Wed, 16 Dec 2026 04:28:54 GMT
+  Open software engineering roles steady, juniors scarce IT Brief Australia
+- [25 web developer portfolio examples for your inspiration - Hostinger](https://news.google.com/rss/articles/CBMicEFVX3lxTE1tV2N6dENRMlg3NlFFTFM0VjJyVmxjU2Y2bzh5SnBBRmx3emcxTXRlSGdaM0Z1TWxna1g3MmNNTjMwM1dBMy1xTWN6M284U3hSNnltNEZRVFNVQUswTU16ZE0xbGFueTVHSGN1aVJCNXU?oc=5) — Tue, 29 Dec 2026 08:00:00 GMT
+  25 web developer portfolio examples for your inspiration Hostinger
 
 ## Stable study resources
 

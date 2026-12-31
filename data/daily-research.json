@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T10:01:27+00:00",
+  "checked_at": "2026-12-31T09:55:46+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -14,23 +14,39 @@
     {
       "topic": "Google engineering and hiring updates",
       "source": "https://news.google.com/rss/search?q=Google%20engineering%20hiring%20software%20careers&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": "unavailable",
+      "status": "checked",
       "items": [],
-      "error": "HTTPError"
+      "error": "",
+      "http_status": 200
     },
     {
       "topic": "Software engineering interview preparation",
       "source": "https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": "unavailable",
+      "status": "checked",
       "items": [],
-      "error": "HTTPError"
+      "error": "",
+      "http_status": 200
     },
     {
       "topic": "India software engineering openings",
       "source": "https://news.google.com/rss/search?q=software%20engineer%20backend%20full%20stack%20jobs%20India&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": "unavailable",
-      "items": [],
-      "error": "HTTPError"
+      "status": "checked",
+      "items": [
+        {
+          "title": "Open software engineering roles steady, juniors scarce - IT Brief Australia",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTNXUzRHOW1QQkR0cGFZb3F4MGpiZWc5NllVWlp3XzVSekdQd2VTbENONWc5WDFhREdsYmtUOVhacTBCanZGLV96R0tqZ2ZUUklpRlRBbzQxcTFhYkJ3eWJDanFkMlVCcElJRGppNVc3UlAyeFVXLWUxZ3FDUHJQYVNrcFo4WGluV3c?oc=5",
+          "published": "Wed, 16 Dec 2026 04:28:54 GMT",
+          "summary": "Open software engineering roles steady, juniors scarce IT Brief Australia"
+        },
+        {
+          "title": "25 web developer portfolio examples for your inspiration - Hostinger",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tV2N6dENRMlg3NlFFTFM0VjJyVmxjU2Y2bzh5SnBBRmx3emcxTXRlSGdaM0Z1TWxna1g3MmNNTjMwM1dBMy1xTWN6M284U3hSNnltNEZRVFNVQUswTU16ZE0xbGFueTVHSGN1aVJCNXU?oc=5",
+          "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "summary": "25 web developer portfolio examples for your inspiration Hostinger"
+        }
+      ],
+      "error": "",
+      "http_status": 200
     }
   ],
   "resources": [
@@ -66,5 +82,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 0
+  "news_item_count": 2
 }
