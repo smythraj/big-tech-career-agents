@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2026-12-31T09:55:46+00:00 UTC
+Updated: 2027-01-01T10:24:47+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -36,6 +36,8 @@ Source: https://news.google.com/rss/search?q=software%20engineer%20backend%20ful
   Open software engineering roles steady, juniors scarce IT Brief Australia
 - [25 web developer portfolio examples for your inspiration - Hostinger](https://news.google.com/rss/articles/CBMicEFVX3lxTE1tV2N6dENRMlg3NlFFTFM0VjJyVmxjU2Y2bzh5SnBBRmx3emcxTXRlSGdaM0Z1TWxna1g3MmNNTjMwM1dBMy1xTWN6M284U3hSNnltNEZRVFNVQUswTU16ZE0xbGFueTVHSGN1aVJCNXU?oc=5) — Tue, 29 Dec 2026 08:00:00 GMT
   25 web developer portfolio examples for your inspiration Hostinger
+- [💻 Austin IT Jobs: Multiple Senior & Staff Roles $90K–$546K - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU29nbEVacmo5NVYyZGxNX0UwUHQ5aXFGY2FBVmpLaU03NnVUMktjbmszN2JLWjdrNHNkZzJPZDgzRDIxUmwyWGQtWFlHWmlITTVCWVJUNW5kanVvS1J5SG13ZmVBai0zT1NsYVF1cFFYODEwNG40bUVmY0JCSUJWZUR1QWxueWNLVkcyTlRtWXBLWnhTbE9RMW9ObUZKRGt4UlJKVGp6OWxzamhyLWR0VWdibnFlcVA2czhVUG0tQjg?oc=5) — Tue, 29 Dec 2026 00:46:11 GMT
+  💻 Austin IT Jobs: Multiple Senior & Staff Roles $90K–$546K NewsBreak: Local News & Alerts
 
 ## Stable study resources
 

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T09:55:46+00:00",
+  "checked_at": "2027-01-01T10:24:47+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -43,6 +43,12 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tV2N6dENRMlg3NlFFTFM0VjJyVmxjU2Y2bzh5SnBBRmx3emcxTXRlSGdaM0Z1TWxna1g3MmNNTjMwM1dBMy1xTWN6M284U3hSNnltNEZRVFNVQUswTU16ZE0xbGFueTVHSGN1aVJCNXU?oc=5",
           "published": "Tue, 29 Dec 2026 08:00:00 GMT",
           "summary": "25 web developer portfolio examples for your inspiration Hostinger"
+        },
+        {
+          "title": "💻 Austin IT Jobs: Multiple Senior & Staff Roles $90K–$546K - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU29nbEVacmo5NVYyZGxNX0UwUHQ5aXFGY2FBVmpLaU03NnVUMktjbmszN2JLWjdrNHNkZzJPZDgzRDIxUmwyWGQtWFlHWmlITTVCWVJUNW5kanVvS1J5SG13ZmVBai0zT1NsYVF1cFFYODEwNG40bUVmY0JCSUJWZUR1QWxueWNLVkcyTlRtWXBLWnhTbE9RMW9ObUZKRGt4UlJKVGp6OWxzamhyLWR0VWdibnFlcVA2czhVUG0tQjg?oc=5",
+          "published": "Tue, 29 Dec 2026 00:46:11 GMT",
+          "summary": "💻 Austin IT Jobs: Multiple Senior & Staff Roles $90K–$546K NewsBreak: Local News & Alerts"
         }
       ],
       "error": "",
@@ -82,5 +88,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 2
+  "news_item_count": 3
 }
