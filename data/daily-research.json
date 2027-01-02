@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T10:24:47+00:00",
+  "checked_at": "2027-01-02T09:42:47+00:00",
   "timezone": "UTC",
   "google_careers_url": "https://www.google.com/about/careers/applications/jobs/results/?q=software%20engineer&location=India",
   "feeds": [
@@ -23,7 +23,14 @@
       "topic": "Software engineering interview preparation",
       "source": "https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en",
       "status": "checked",
-      "items": [],
+      "items": [
+        {
+          "title": "How Hackers Will Shape Data Careers in 2027 | by Vishal Barvaliya | Dec, 2026 - DataDrivenInvestor",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTlqVlRsX0Fpc1l3TVVRWTNYZWJZT2hZV3d2NXp3VmlKZXZ3djR3Und5VWhWdDF6LVVvbC0xdlNkQ21EVnNqYkM0NlFxTUR2aTJZMzR0ZFI2WUlxSTFHbWNsRUNTekNQZFE3N1pkdW05TW1ZSU54YVZWYzFpU1lGTmQtQXZUY19CWFpBLXZVUW9sODA1V3MwalZR?oc=5",
+          "published": "Thu, 31 Dec 2026 02:01:23 GMT",
+          "summary": "How Hackers Will Shape Data Careers in 2027 | by Vishal Barvaliya | Dec, 2026 DataDrivenInvestor"
+        }
+      ],
       "error": "",
       "http_status": 200
     },
@@ -88,5 +95,5 @@
     "page_title_detected": "careers",
     "message": "Official search page responded. This does not confirm that any specific role is open."
   },
-  "news_item_count": 3
+  "news_item_count": 4
 }

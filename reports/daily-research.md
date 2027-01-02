@@ -1,6 +1,6 @@
 # Daily Career Research
 
-Updated: 2027-01-01T10:24:47+00:00 UTC
+Updated: 2027-01-02T09:42:47+00:00 UTC
 
 > Daily research leads from items published in the last 21 days, not guaranteed vacancies. Verify roles and claims on the linked source before acting.
 
@@ -26,7 +26,8 @@ No items could be retrieved on this run. Status: checked.
 
 Source: https://news.google.com/rss/search?q=software%20engineering%20interview%20preparation%20DSA%20system%20design&hl=en-IN&gl=IN&ceid=IN:en
 
-No items could be retrieved on this run. Status: checked.
+- [How Hackers Will Shape Data Careers in 2027 | by Vishal Barvaliya | Dec, 2026 - DataDrivenInvestor](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTlqVlRsX0Fpc1l3TVVRWTNYZWJZT2hZV3d2NXp3VmlKZXZ3djR3Und5VWhWdDF6LVVvbC0xdlNkQ21EVnNqYkM0NlFxTUR2aTJZMzR0ZFI2WUlxSTFHbWNsRUNTekNQZFE3N1pkdW05TW1ZSU54YVZWYzFpU1lGTmQtQXZUY19CWFpBLXZVUW9sODA1V3MwalZR?oc=5) — Thu, 31 Dec 2026 02:01:23 GMT
+  How Hackers Will Shape Data Careers in 2027 | by Vishal Barvaliya | Dec, 2026 DataDrivenInvestor
 
 ## India software engineering openings
 
